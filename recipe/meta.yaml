@@ -3,7 +3,7 @@
 
 package:
   name: r-nabor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 47938dcc987279281c13abfd667660bf1b3b76af116136a27eb066ee1a4b43da
 
 build:
-  number: 5
+  number: 6
   rpaths:
     - lib/R/lib/
     - lib/
